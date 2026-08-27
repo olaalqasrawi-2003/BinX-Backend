@@ -4,18 +4,20 @@
 
 During Week 06, I worked on Sprint 1 of the **Cardiac Patient Monitoring System**, an ASP.NET Core Web API for managing cardiac patients, vital signs, medications, and appointments.
 
-Throughout the week, I focused on improving the project data model, working with Entity Framework Core, implementing efficient API queries, handling multi-step database operations, reviewing the Sprint work, and testing the API using Postman.
+Throughout the week, I focused on Sprint planning, database design, Entity Framework Core, efficient API read operations, multi-step database transactions, Postman testing, and the Sprint review and retrospective.
 
 ---
 
-## Day 01 - Data Modeling & ERD
+## Day 01 - Sprint 1 Planning & Project Database Design
 
-On Day 01, I focused on reviewing and improving the database design of the Cardiac Patient Monitoring System.
+On Day 01, I focused on planning Sprint 1 and designing the database structure for the Cardiac Patient Monitoring System.
 
 ### What I Did
 
-- Reviewed the main project entities.
-- Worked with:
+- Defined the Sprint 1 goal.
+- Prepared the Sprint 1 backlog.
+- Reviewed and planned the Sprint 1 tasks.
+- Reviewed the main project entities:
   - Patients
   - Vital Signs
   - Medications
@@ -26,20 +28,21 @@ On Day 01, I focused on reviewing and improving the database design of the Cardi
 
 ### Result
 
-The project had a clear database structure and ERD showing the relationships between the main entities.
+Sprint 1 had a clear goal and backlog, and the project had a documented database structure and ERD showing the relationships between the main entities.
 
 ---
 
-## Day 02 - EF Core Migrations & Database Setup
+## Day 02 - EF Core Data Model & Migrations
 
-On Day 02, I worked with Entity Framework Core and the project database.
+On Day 02, I worked with Entity Framework Core and prepared the Sprint 1 database model.
 
 ### What I Did
 
 - Reviewed the EF Core data model.
 - Worked with `AppDbContext`.
-- Created and applied the Sprint 1 database migration.
+- Configured entity relationships using the EF Core Fluent API.
 - Worked with database seed data.
+- Created and applied the Sprint 1 database migration.
 - Verified the database structure after applying the migration.
 
 ### Migration
@@ -50,13 +53,13 @@ The Sprint 1 migration created during this work was:
 
 ### Result
 
-The project database was synchronized with the Sprint 1 data model successfully.
+The EF Core data model was configured and the project database was synchronized successfully with the Sprint 1 model.
 
 ---
 
 ## Day 03 - Pagination, Filtering, Sorting & DTO Projection
 
-On Day 03, I improved the Patients API query functionality.
+On Day 03, I improved the Patients API read functionality.
 
 ### What I Did
 
@@ -65,6 +68,7 @@ On Day 03, I improved the Patients API query functionality.
 - Implemented sorting.
 - Used DTO projection to return only the required patient information.
 - Worked with EF Core queries to retrieve data efficiently.
+- Tested the read functionality.
 
 ### Concepts Applied
 
@@ -83,7 +87,7 @@ The Patients API became more flexible and efficient when retrieving patient data
 
 ## Day 04 - Multi-Step Write Operation & Transaction
 
-On Day 04, I worked on a multi-step database operation.
+On Day 04, I worked on a multi-step database write operation.
 
 ### What I Did
 
@@ -98,7 +102,7 @@ On Day 04, I worked on a multi-step database operation.
 
 ### Result
 
-The appointment and vital sign could be created together safely as one database operation.
+The appointment and vital sign could be created together safely as one database operation using a transaction.
 
 ---
 
@@ -139,16 +143,16 @@ I reviewed the Sprint 1 implementation and confirmed the main functionality comp
 
 An improvement was identified for the next Sprint:
 
-- Add automated tests for the multi-step transaction behavior.
+- Review and improve the multi-step write endpoint structure and add automated tests for the transaction behavior.
 
 ### Sprint Retrospective
 
 #### What Went Well
 
 - The Sprint 1 API functionality was implemented successfully.
-- EF Core queries worked correctly.
+- Pagination, filtering, sorting, and DTO projection worked correctly.
 - The multi-step transaction worked successfully.
-- The API was verified using Postman.
+- Postman testing confirmed the expected successful and error responses.
 
 #### What Could Improve
 
@@ -157,13 +161,13 @@ An improvement was identified for the next Sprint:
 
 #### Action Item for Sprint 2
 
-- Add automated tests for successful commit and rollback scenarios.
+- Add automated tests for the multi-step transaction, including successful commit and rollback scenarios.
 
 ---
 
 ## Sprint 1 Migration History
 
-The project currently contains the following migrations:
+The project currently contains the following EF Core migrations:
 
 - `20260811213922_InitialCreate`
 - `20260816212803_SyncCurrentModels`
@@ -191,8 +195,8 @@ The project currently contains the following migrations:
 
 ## Week 06 Summary
 
-During Week 06, I completed Sprint 1 work on the Cardiac Patient Monitoring System.
+During Week 06, I completed Sprint 1 work on the **Cardiac Patient Monitoring System**.
 
-I designed and reviewed the project data model, worked with EF Core migrations and database setup, implemented pagination, filtering, sorting, and DTO projection, and created a multi-step database operation using transactions.
+I planned the Sprint 1 goal and backlog, designed and reviewed the project database model and ERD, configured the EF Core data model, worked with seed data and migrations, and implemented pagination, filtering, sorting, and DTO projection for the Patients API.
 
-I also tested the Sprint functionality using Postman, reviewed successful and error scenarios, documented the Sprint results, identified improvements for Sprint 2, and created a Pull Request for mentor code review.
+I also implemented a multi-step database operation that creates an appointment and a vital sign using an EF Core transaction. Finally, I tested the Sprint functionality using Postman, reviewed successful and error scenarios, documented the Sprint results, identified improvements for Sprint 2, and created a Pull Request for mentor code review.
